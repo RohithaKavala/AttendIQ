@@ -1,0 +1,19 @@
+# Node.js
+frontend/node_modules/
+frontend/dist/
+
+# Python
+backend/__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# Environment variables
+.env
+
+# Generated QR images
+backend/attendance_qr.png
+
+# VS Code settings (optional)
+.vscode/
